@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #0a0a0a;
+    color: #fff;
+  }
+
+  .hero {
+    background: url('raw.png') no-repeat center center/cover;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .hero h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: 4rem;
+    background: linear-gradient(90deg, #f00, #fff, #0ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 3px 3px #000;
+  }
+
+  .slider {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 1rem;
+    padding: 1rem;
+    background: #111;
+  }
+
+  .slider img {
+    height: 300px;
+    border-radius: 16px;
+    scroll-snap-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .slider img:hover {
+    transform: scale(1.05);
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    background-color: #111;
+  }
+
+  .card {
+    background-color: #1c1c1c;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+    transition: transform 0.3s;
+  }
+
+  .card img {
+    width: 100%;
+    display: block;
+  }
+
+  .card:hover {
+    transform: translateY(-10px);
+  }
+
+  .card .info {
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .lifestyle-section {
+    text-align: center;
+    background: #181818;
+    padding: 4rem 2rem;
+  }
+
+  .lifestyle-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+.lifestyle-section p {
+    font-weight: 300;
+    color: #aaa;
+    max-width: 600px;
+    margin: 0 auto;
+}

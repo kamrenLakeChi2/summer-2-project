@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pryde Product</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="product-details" id="productDetails"></main>
+
+  <script src="products.js"></script>
+  <script>
+    const productIndex = localStorage.getItem('selectedProduct');
+    const product = products[productIndex];
+
+    const details = document.getElementById('productDetails');
+    details.innerHTML = `
+      <img src="${product.image}" alt="${product.name}" class="detail-image">
+      <div class="detail-info">
+        <h1>${product.name}</h1>
+        <p class="price">$${product.price}</p>
+        <p>${product.description}</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <a href="shop.html" class="back-link">← Back to Shop</a>
+      </div>
+    `;
+  </script>
+</body>
+</html>

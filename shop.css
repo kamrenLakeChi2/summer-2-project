@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', sans-serif;
+    overflow-x: hidden;
+}
+
+section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    color: white;
+    transition: background-color 1s ease;
+}
+
+/* Stage Colors */
+#stage1 { background-color: #2a0000; } /* Dark injury stage */
+#stage2 { background-color: #a83232; } /* Recovery stage */
+#stage3 { background-color: #ffcccc; color: #333; } /* Triumph stage */
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.3rem;
+    max-width: 700px;
+}
+
+/* Product Cards */
+.products {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.product {
+    background: white;
+    color: #333;
+    border-radius: 12px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin: 15px 0 5px;
+}
+
+.product p {
+    font-size: 0.9rem;
+    color: #666;
+}
+   
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+

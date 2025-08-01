@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Centered Links</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <!-- Hamburger Menu -->
+  <div class="hamburger" onclick="toggleMenu(event)">
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+  </div>
+
+  <!-- Logo -->
+  <a href="/home" class="nav-logo">
+    <img src="bannerpryde.png" alt="Pryde Logo">
+  </a>
+
+  <!-- Sign Up -->
+  <div class="nav-right">
+    <button onclick="location.href='/signup'">Sign up</button>
+  </div>
+</nav>
+
+<!-- Sidebar Navigation -->
+<div id="sidebar" class="sidebar">
+  <a href="/home">Home</a>
+  <a href="/shop">Shop</a>
+  <a href="/about">About</a>
+  <a href="/contact">Contact</a>
+  <a href="/trending">Trending</a>
+</div>
+<p><b>Welcome</b></p>
+
+<!-- Video -->
+<div class="centered-video">
+  <video width="640" height="360" autoplay muted loop>
+    <source src="Gatorade.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<!-- Product Grid -->
+<div class="product-grid">
+  <a href="/product" class="product-card">
+    <img src="sword.png" alt="Product 1">
+    <div class="overlay">Buy Now</div>
+  </a>
+  <a href="product2.html" class="product-card">
+    <img src="pryde.png" alt="Product 2">
+    <div class="overlay">Buy Now</div>
+  </a>
+  <a href="product3.html" class="product-card">
+    <img src="lock.png" alt="Product 3">
+    <div class="overlay">Buy Now</div>
+  </a>
+</div>
+
+<h3>Want to learn more about us?</h3>
+<div class="center-links">
+  <a href="/about">
+    <img src="about-Shadows.png" alt="Night Logo" style="height: 450px; width: 750px;">
+  </a>
+</div>
+
+<script>
+  function toggleMenu(event) {
+    event.stopPropagation(); // Prevent click from closing immediately
+    const sidebar = document.getElementById("sidebar");
+    sidebar.classList.toggle("active");
+  }
+  
+  // Close menu when clicking outside
+  document.addEventListener("click", function(e) {
+    const sidebar = document.getElementById("sidebar");
+    const hamburger = document.querySelector(".hamburger");
+    
+    if (
+      sidebar.classList.contains("active") && 
+      !sidebar.contains(e.target) && 
+      !hamburger.contains(e.target)
+    ) {
+      sidebar.classList.remove("active");
+    }
+  });
+  </script>
+  
+
+</body>
+</html>
